@@ -1,60 +1,95 @@
 {
-  "updated": "2026-11-28T20:48:32.023721+00:00",
+  "updated": "2026-11-29T13:05:23.000034+00:00",
   "items": [
     {
       "section": "Today",
-      "date": "Saturday 28th November",
-      "title": "Society booking Languard Alarm Society"
-    },
-    {
-      "section": "Today",
-      "date": "Saturday 28th November",
-      "title": "Untouchables' 9-Hole - Back 9"
-    },
-    {
-      "section": "This Week",
       "date": "Sunday 29th November",
       "title": "Mixed December Medal - Sunday"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Tuesday 1st December",
       "title": "Hackers & Whackers' 9-Hole - Front 9 - Mixed Tees"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Tuesday 1st December",
       "title": "Function Presentation for Brihota Golf Society"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Wednesday 2nd December",
       "title": "Ladies' 18-Hole Turkey Trot Stableford"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Friday 4th December",
       "title": "Seniors' 9-Hole Stableford - Winter Front 9"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Friday 4th December",
       "title": "Annual Gala Dinner"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Saturday 5th December",
       "title": "Mixed December Medal - Saturday"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Saturday 5th December",
       "title": "Untouchables' 9-Hole - Front 9"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Sunday 6th December",
       "title": "Drive-In 9-Hole Texas Scramble -- Shotgun Start"
+    },
+    {
+      "section": "Next Week",
+      "date": "Tuesday 8th December",
+      "title": "Hackers & Whackers' 9-Hole - Back 9 - Mixed Tees"
+    },
+    {
+      "section": "Next Week",
+      "date": "Wednesday 9th December",
+      "title": "Ladies' 13-Hole Christmas Hamper Stableford"
+    },
+    {
+      "section": "Next Week",
+      "date": "Friday 11th December",
+      "title": "Senior's Christmas Lunch"
+    },
+    {
+      "section": "Next Week",
+      "date": "Friday 11th December",
+      "title": "Seniors' 9-Hole Stableford - Winter Back 9 Mixed Tees - Shotgun Start"
+    },
+    {
+      "section": "Next Week",
+      "date": "Saturday 12th December",
+      "title": "Children's Christmas Party"
+    },
+    {
+      "section": "Next Week",
+      "date": "Saturday 12th December",
+      "title": "Mixed December Stableford - Saturday"
+    },
+    {
+      "section": "Next Week",
+      "date": "Saturday 12th December",
+      "title": "Untouchables' 9-Hole - Back 9"
+    },
+    {
+      "section": "Next Week",
+      "date": "Sunday 13th December",
+      "title": "Club Christmas Lunch"
+    },
+    {
+      "section": "Next Week",
+      "date": "Sunday 13th December",
+      "title": "Mixed December Stableford - Sunday"
     }
   ]
 }
