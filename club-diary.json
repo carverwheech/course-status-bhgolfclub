@@ -1,65 +1,80 @@
 {
-  "updated": "2026-12-05T21:17:59.209231+00:00",
+  "updated": "2026-12-06T13:02:15.732508+00:00",
   "items": [
     {
       "section": "Today",
-      "date": "Saturday 5th December",
-      "title": "Untouchables' 9-Hole - Front 9"
-    },
-    {
-      "section": "Today",
-      "date": "Saturday 5th December",
-      "title": "Mixed December Medal - Saturday"
-    },
-    {
-      "section": "This Week",
       "date": "Sunday 6th December",
       "title": "Drive-In 9-Hole Texas Scramble -- Shotgun Start"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Tuesday 8th December",
       "title": "Hackers & Whackers' 9-Hole - Back 9 - Mixed Tees"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Wednesday 9th December",
       "title": "Ladies' 13-Hole Christmas Hamper Stableford"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Friday 11th December",
       "title": "Senior's Christmas Lunch"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Friday 11th December",
       "title": "Seniors' 9-Hole Stableford - Winter Back 9 Mixed Tees - Shotgun Start"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Saturday 12th December",
       "title": "Untouchables' 9-Hole - Back 9"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Saturday 12th December",
       "title": "Children's Christmas Party"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Saturday 12th December",
       "title": "Mixed December Stableford - Saturday"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Sunday 13th December",
       "title": "Club Christmas Lunch"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Sunday 13th December",
       "title": "Mixed December Stableford - Sunday"
+    },
+    {
+      "section": "Next Week",
+      "date": "Tuesday 15th December",
+      "title": "Hackers & Whackers' 9-Hole - Front 9 Texas Scramble - Mixed Tees"
+    },
+    {
+      "section": "Next Week",
+      "date": "Wednesday 16th December",
+      "title": "Ladies' 18-Hole Christmas Greensomes"
+    },
+    {
+      "section": "Next Week",
+      "date": "Friday 18th December",
+      "title": "Seniors' 9-Hole Stableford - Winter Front 9 - Mixed Tees"
+    },
+    {
+      "section": "Next Week",
+      "date": "Saturday 19th December",
+      "title": "Untouchables' 9-Hole 2 clubs and a putter stableford- Front 9"
+    },
+    {
+      "section": "Next Week",
+      "date": "Sunday 20th December",
+      "title": "Turkey Trot Scramble"
     }
   ]
 }
