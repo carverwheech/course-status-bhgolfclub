@@ -1,35 +1,55 @@
 {
-  "updated": "2026-12-19T22:18:25.263682+00:00",
+  "updated": "2026-12-20T09:58:59.444831+00:00",
   "items": [
     {
       "section": "Today",
-      "date": "Saturday 19th December",
-      "title": "Untouchables' 9-Hole 2 clubs and a putter stableford- Front 9"
-    },
-    {
-      "section": "This Week",
       "date": "Sunday 20th December",
       "title": "Mixed - Turkey Trot Scramble"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Tuesday 22nd December",
       "title": "Hackers & Whackers' 9-Hole - Back 9 - Mixed Tees"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Wednesday 23rd December",
       "title": "Ladies' Roll-up"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Friday 25th December",
       "title": "Clubhouse Closed"
     },
     {
-      "section": "Next Week",
+      "section": "This Week",
       "date": "Saturday 26th December",
       "title": "Clubhouse Closed"
+    },
+    {
+      "section": "Next Week",
+      "date": "Tuesday 29th December",
+      "title": "Hackers & Whackers' 9-Hole - Front 9 - Mixed Tees"
+    },
+    {
+      "section": "Next Week",
+      "date": "Friday 1st January",
+      "title": "Clubhouse Closed"
+    },
+    {
+      "section": "Next Week",
+      "date": "Saturday 2nd January",
+      "title": "New Years Shambles"
+    },
+    {
+      "section": "Next Week",
+      "date": "Saturday 2nd January",
+      "title": "Untouchables' 9-Hole - Front 9"
+    },
+    {
+      "section": "Next Week",
+      "date": "Sunday 3rd January",
+      "title": "Beat the Staff"
     }
   ]
 }
