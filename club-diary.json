@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-26T20:41:25.004082+00:00",
+  "updated": "2026-12-27T00:08:21.716606+00:00",
   "items": [
     {
-      "section": "Today",
-      "date": "Saturday 26th December",
-      "title": "Clubhouse Closed"
-    },
-    {
       "section": "This Week",
       "date": "Tuesday 29th December",
       "title": "Hackers & Whackers' 9-Hole - Front 9 - Mixed Tees"
@@ -32,64 +27,44 @@
       "title": "Beat the Staff"
     },
     {
-      "section": "This Week",
-      "date": "19th October",
-      "title": "Winter Tees Now in Play"
-    },
-    {
-      "section": "This Week",
-      "date": "26th March",
-      "title": "Summer Tees Now in Play"
-    },
-    {
-      "section": "This Week",
-      "date": "27th January",
-      "title": "Storm Chandra Course Closure"
-    },
-    {
-      "section": "This Week",
-      "date": "20th January",
-      "title": "Green Sizing Restoration"
-    },
-    {
-      "section": "This Week",
-      "date": "10th December",
-      "title": "New Head Golf Professional Nick Davis"
-    },
-    {
-      "section": "This Week",
-      "date": "27th October",
-      "title": "Greens Update Autumn 2025"
-    },
-    {
-      "section": "This Week",
-      "date": "1st January",
-      "title": "Greens Frost Policy"
+      "section": "Next Week",
+      "date": "Tuesday 5th January",
+      "title": "Haggs Christmas Lunch"
     },
     {
       "section": "Next Week",
-      "date": "Tuesday 29th December",
-      "title": "Hackers & Whackers' 9-Hole - Front 9 - Mixed Tees"
+      "date": "Tuesday 5th January",
+      "title": "Hackers & Whackers' 9-Hole - Back 9 - Mixed Tees"
     },
     {
       "section": "Next Week",
-      "date": "Friday 1st January",
-      "title": "Clubhouse Closed"
+      "date": "Wednesday 6th January",
+      "title": "Ladies 9-Hole Flag and New Years Lunch"
     },
     {
       "section": "Next Week",
-      "date": "Saturday 2nd January",
-      "title": "New Years Shambles"
+      "date": "Wednesday 6th January",
+      "title": "Ladies' 9-Hole Flag"
     },
     {
       "section": "Next Week",
-      "date": "Saturday 2nd January",
-      "title": "Untouchables' 9-Hole - Front 9"
+      "date": "Friday 8th January",
+      "title": "Seniors' 9-Hole Stableford - Winter Back 9"
     },
     {
       "section": "Next Week",
-      "date": "Sunday 3rd January",
-      "title": "Beat the Staff"
+      "date": "Saturday 9th January",
+      "title": "Untouchables' 9-Hole - Back 9"
+    },
+    {
+      "section": "Next Week",
+      "date": "Saturday 9th January",
+      "title": "Mixed January Medal- Saturday"
+    },
+    {
+      "section": "Next Week",
+      "date": "Sunday 10th January",
+      "title": "Mixed January Medal - Sunday"
     }
   ]
 }
